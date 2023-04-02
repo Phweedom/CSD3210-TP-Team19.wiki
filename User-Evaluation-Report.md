@@ -29,7 +29,7 @@ From our data gathered, we are going to exclude respondent who answered with neu
 |Things seem to be happening automatically. | 20 | 1 |
 |I felt like time flies really fast | 16 | 6 |
 
-**Flow Analyze:** The majority of the users knew the objective of the task well and felt that the task was challenging enough. Additionally, they had a strong sense of what to do and it seems like a seamless experience where things happen automatically. However, a little over half of the respondents did not feel that the time was passing quickly.
+**Flow Analyze:** The majority of the users knew the objective of the task well and felt that the task was challenging enough. Additionally, they had a strong sense of what to do and it seems like a seamless experience where things happen automatically. However, a significant portion of the respondents did not agree that the time was passing by quickly.
 
 |**VR Cybersickness Question**| **Percentage of agrees out of 100** |
 |---------------------|-----------------------------|
@@ -42,11 +42,12 @@ From our data gathered, we are going to exclude respondent who answered with neu
 **Cybersickness Analyze:** The majority of users reported experiencing some level of cybersickness, with discomfort, dizziness, fatigue, and difficulty focusing being the most commonly reported symptoms. However, a significant percentage of users did not experience blurred vision.
 
 ## Conclusions and Mitigations
-- **Presence:** To better improve the experience, we targeted to fix the delay between the actions and expected outcomes as that was the main issue that was found through the questionnaire.
+- **Presence:** To enhance the overall experience, we plan to address the delay between actions and expected outcomes, which was the primary concern raised by users in the presence questionnaire. We also intend to add UI instructions or guides to improve users' proficiency in moving and interacting with the virtual environment.
 
-- **Flow:** TODO
+- **Flow:** we aim to create a clear objective and provide instructions to help users complete the task. This will give users a better sense of what they need to do and help them feel more engaged. Additionally, introducing new game mechanics can provide more challenges for users and make the experience more enjoyable. By implementing these changes, we hope to improve the overall flow of the game and help users feel like time is passing quickly
 
-- **Cybersickness:** TODO
+- **Cybersickness:** we aim to limit movement and avoid abrupt changes in direction as our game is mostly a static game. This prevents the user from having to make fast movements and exacerbates the mismatch between the user’s visual and physical senses. We could also reduce motion blur in the future as it may also contribute to cybersickness.
+
 
 ## Individual Responses
 
