@@ -18,11 +18,14 @@ Below are the respective tools that we used to measure each section:
 >Users generally encounter discomfort and difficulty focusing after using the application. In terms of fatigue and dizziness, half of the users
 
 ## Conclusions and Mitigations
-* Presence: To better improve the experience, we targeted to fix the delay between the actions and expected outcomes as that was the main issue that was found through the questionnaire.
+* Presence
+>To better improve the experience, we targeted to fix the delay between the actions and expected outcomes as that was the main issue that was found through the questionnaire.
 
-* Flow:
+* Flow
+>TODO
 
-* Cybersickness:
+* Cybersickness
+>TODO
 
 ## References
 https://omb.report/icr/202012-0920-016/doc/107354700 
