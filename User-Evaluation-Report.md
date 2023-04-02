@@ -33,6 +33,6 @@ The individual responses have been collated into a pdf document and can be found
 * [insert link]
 
 ## References
-https://omb.report/icr/202012-0920-016/doc/107354700 
-https://ess22012.files.wordpress.com/2012/09/flow-state-scale004.pdf 
-https://edutechwiki.unige.ch/en/Presence/Presence_Questionnaire_(PQ) 
+* https://omb.report/icr/202012-0920-016/doc/107354700 
+* https://ess22012.files.wordpress.com/2012/09/flow-state-scale004.pdf 
+* https://edutechwiki.unige.ch/en/Presence/Presence_Questionnaire_(PQ) 
