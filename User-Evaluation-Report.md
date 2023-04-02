@@ -10,22 +10,24 @@ Below are the respective tools that we used to measure each section:
 ## Data Analyzed
 
 
-* Presence
->From our data gathered, users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
-* Flow
->For the flow of the experience, there were varied responses. Majority of the users knew the objective of the task well and felt that the task was challenging enough. There was however a variety of responses as to whether time was passing quickly.
-* Cybersickness
->Users generally encounter discomfort and difficulty focusing after using the application. In terms of fatigue and dizziness, half of the users
+- Presence
+From our data gathered, users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
+
+- Flow
+For the flow of the experience, there were varied responses. Majority of the users knew the objective of the task well and felt that the task was challenging enough. There was however a variety of responses as to whether time was passing quickly.
+
+- Cybersickness
+Users generally encounter discomfort and difficulty focusing after using the application. In terms of fatigue and dizziness, half of the users
 
 ## Conclusions and Mitigations
-* Presence
->To better improve the experience, we targeted to fix the delay between the actions and expected outcomes as that was the main issue that was found through the questionnaire.
+- Presence
+To better improve the experience, we targeted to fix the delay between the actions and expected outcomes as that was the main issue that was found through the questionnaire.
 
-* Flow
->TODO
+- Flow
+TODO
 
-* Cybersickness
->TODO
+- Cybersickness
+TODO
 
 ## Individual Responses
 
