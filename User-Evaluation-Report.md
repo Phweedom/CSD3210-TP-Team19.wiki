@@ -19,13 +19,27 @@ From our data gathered:
 |I felt quite proficient at moving and interacting with the virtual environment | 21 |
 |There was a little delay between my actions and expected outcomes | 22 |
 
-**Presence Conclusion:** From our data gathered, users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
+**Presence Analyze:** Users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
 
+|**Flow Question**| **No. of agrees out of 30** |
+|---------------------|-----------------------------|
+|I knew what I wanted to achieve. | 21 |
+|The task given was challenging, but I believe my current skill allows me to complete it. | 19 |
+|I had a strong sense of what I wanted to do | 20 |
+|Things seem to be happening automatically. | 20 |
+|I felt like time flies really fast | 16 |
 
+**Flow Analyze:** The majority of the users knew the objective of the task well and felt that the task was challenging enough. Additionally, they had a strong sense of what to do and it seems like a seamless experience where things happen automatically. However, a little over half of the respondents did not feel that the time was passing quickly.
 
-- **Flow:** For the flow of the experience, there were varied responses. Majority of the users knew the objective of the task well and felt that the task was challenging enough. There was however a variety of responses as to whether time was passing quickly.
+|**VR Cybersickness Question**| **Percentage of agrees out of 100** |
+|---------------------|-----------------------------|
+|I did not feel any general discomfort. | 30% |
+|I did not feel fatigued. | 53.3% |
+|I did not have difficulties focusing. | 56.7% |
+|I did not feel any dizziness when I close my eyes. | 43.3% |
+|I did not experience any blurred vision | 60% |
 
-- **Cybersickness:** Users generally encounter discomfort and difficulty focusing after using the application. In terms of fatigue and dizziness, half of the users
+**Cybersickness Analyze:** The majority of users reported experiencing some level of cybersickness, with discomfort, dizziness, and difficulty focusing being the most commonly reported symptoms. However, a significant percentage of users did not experience blurred vision.
 
 ## Conclusions and Mitigations
 - **Presence:** To better improve the experience, we targeted to fix the delay between the actions and expected outcomes as that was the main issue that was found through the questionnaire.
@@ -37,7 +51,7 @@ From our data gathered:
 ## Individual Responses
 
 The individual responses have been collated into a pdf document and can be found in the link below
-* [insert link]
+* https://github.com/Phweedom/CSD3210-TP-Team19/blob/main/UserEvaluation.pdf
 
 ## References
 * https://omb.report/icr/202012-0920-016/doc/107354700 
