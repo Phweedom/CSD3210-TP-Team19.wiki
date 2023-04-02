@@ -13,13 +13,15 @@ There are a total of 30 participants who participated in our user testing.<br>
 From our data gathered:
 |**Presence Question**| **No. of agrees out of 30** |
 |---------------------|-----------------------------|
-|The environment was responsive to the actions that they did. | 24 |
-|Their interactions with the environment felt natural. | 23 |
-|They felt involved in the virtual environment | 24 |
-|They felt quite proficient at moving and interacting with the virtual environment | 21 |
-|There was little delay between their actions and expected outcomes | 22 |
+|The environment was responsive to the actions that I did. | 24 |
+|My interactions with the environment felt natural. | 23 |
+|I felt involved in the virtual environment experience | 24 |
+|I felt quite proficient at moving and interacting with the virtual environment | 21 |
+|There was a little delay between my actions and expected outcomes | 22 |
 
-**Conclusion:** From our data gathered, users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
+**Presence Conclusion:** From our data gathered, users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
+
+
 
 - **Flow:** For the flow of the experience, there were varied responses. Majority of the users knew the objective of the task well and felt that the task was challenging enough. There was however a variety of responses as to whether time was passing quickly.
 
