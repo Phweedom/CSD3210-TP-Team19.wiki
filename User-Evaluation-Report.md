@@ -10,24 +10,24 @@ Below are the respective tools that we used to measure each section:
 ## Data Analyzed
 
 There are a total of 30 participants who participated in our user testing.<br>
-From our data gathered:
-|**Presence Question**| **No. of agrees out of 30** |
-|---------------------|-----------------------------|
-|The environment was responsive to the actions that I did. | 24 |
-|My interactions with the environment felt natural. | 23 |
-|I felt involved in the virtual environment experience | 24 |
-|I felt quite proficient at moving and interacting with the virtual environment | 21 |
-|There was a little delay between my actions and expected outcomes | 22 |
+From our data gathered, we are going to exclude respondent who answered with neutral and places our focus mainly on those who agrees and disagrees:
+|**Presence Question**| **No. of agrees out of 30** | **No. of disagrees out of 30** |
+|---------------------|-----------------------------|--------------------------------|
+|The environment was responsive to the actions that I did. | 24 | 0 |
+|My interactions with the environment felt natural. | 23 | 1 |
+|I felt involved in the virtual environment experience | 24 | 0 |
+|I felt quite proficient at moving and interacting with the virtual environment | 21 | 4 |
+|There was a little delay between my actions and expected outcomes | 22 | 4 |
 
 **Presence Analyze:** Users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
 
-|**Flow Question**| **No. of agrees out of 30** |
-|---------------------|-----------------------------|
-|I knew what I wanted to achieve. | 21 |
-|The task given was challenging, but I believe my current skill allows me to complete it. | 19 |
-|I had a strong sense of what I wanted to do | 20 |
-|Things seem to be happening automatically. | 20 |
-|I felt like time flies really fast | 16 |
+|**Flow Question**| **No. of agrees out of 30** | **No. of disagrees out of 30** |
+|---------------------|-------------------------|--------------------------------|
+|I knew what I wanted to achieve. | 21 | 2 |
+|The task given was challenging, but I believe my current skill allows me to complete it. | 19 | 1 |
+|I had a strong sense of what I wanted to do | 20 | 2 |
+|Things seem to be happening automatically. | 20 | 1 |
+|I felt like time flies really fast | 16 | 6 |
 
 **Flow Analyze:** The majority of the users knew the objective of the task well and felt that the task was challenging enough. Additionally, they had a strong sense of what to do and it seems like a seamless experience where things happen automatically. However, a little over half of the respondents did not feel that the time was passing quickly.
 
