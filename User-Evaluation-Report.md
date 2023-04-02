@@ -29,7 +29,7 @@ Below are the respective tools that we used to measure each section:
 
 ## Individual Responses
 
-The individual responses have been collated into a pdf format and can be found in the link below
+The individual responses have been collated into a pdf document and can be found in the link below
 <insert link>
 
 ## References
