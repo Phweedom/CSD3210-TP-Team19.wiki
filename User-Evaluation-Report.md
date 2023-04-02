@@ -27,6 +27,11 @@ Below are the respective tools that we used to measure each section:
 * Cybersickness
 >TODO
 
+## Individual Responses
+
+The individual responses have been collated into a pdf format and can be found in the link below
+<insert link>
+
 ## References
 https://omb.report/icr/202012-0920-016/doc/107354700 
 https://ess22012.files.wordpress.com/2012/09/flow-state-scale004.pdf 
