@@ -1,4 +1,4 @@
-## Data Collection Method:
+## Data Collection Method
 
 We used questionnaires as our main source of data collection as it is the most accessible way of getting feedback from our users. Our questionnaire is split into 3 sections where there are 5 questions each to measure presence, flow and cybersickness respectively.
 
@@ -7,7 +7,7 @@ Below are the respective tools that we used to measure each section:
 * **Flow:** Flow state scale (FSS)
 * **Cybersickness:** Virtual Reality Sickness Questionnaire (VRSQ)
 
-## Data Analyzed:
+## Data Analyzed
 
 
 * Presence
