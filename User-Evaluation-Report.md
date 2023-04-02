@@ -39,7 +39,7 @@ From our data gathered:
 |I did not feel any dizziness when I close my eyes. | 43.3% |
 |I did not experience any blurred vision | 60% |
 
-**Cybersickness Analyze:** The majority of users reported experiencing some level of cybersickness, with discomfort, dizziness, and difficulty focusing being the most commonly reported symptoms. However, a significant percentage of users did not experience blurred vision.
+**Cybersickness Analyze:** The majority of users reported experiencing some level of cybersickness, with discomfort, dizziness, fatigue, and difficulty focusing being the most commonly reported symptoms. However, a significant percentage of users did not experience blurred vision.
 
 ## Conclusions and Mitigations
 - **Presence:** To better improve the experience, we targeted to fix the delay between the actions and expected outcomes as that was the main issue that was found through the questionnaire.
