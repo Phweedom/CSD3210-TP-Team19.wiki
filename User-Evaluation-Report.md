@@ -17,8 +17,9 @@ From our data gathered:
 |Their interactions with the environment felt natural. | 23 |
 |They felt involved in the virtual environment | 24 |
 |They felt quite proficient at moving and interacting with the virtual environment | 21 |
-|There were little delay between their actions and expected outcomes | 22 |
-|From our data gathered, users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.|
+|There was little delay between their actions and expected outcomes | 22 |
+
+**Conclusion:** From our data gathered, users generally experienced a good sense of presence in the environment. Users found that the interactions were responsive and natural to a certain extent and became proficient in the controls at the end of the experience. Presence was mainly well maintained but users did report a slight delay between the actions and expected outcomes.
 
 - **Flow:** For the flow of the experience, there were varied responses. Majority of the users knew the objective of the task well and felt that the task was challenging enough. There was however a variety of responses as to whether time was passing quickly.
 
