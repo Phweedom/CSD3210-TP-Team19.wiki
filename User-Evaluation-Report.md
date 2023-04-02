@@ -30,7 +30,7 @@ Below are the respective tools that we used to measure each section:
 ## Individual Responses
 
 The individual responses have been collated into a pdf document and can be found in the link below
-<insert link>
+*insert link
 
 ## References
 https://omb.report/icr/202012-0920-016/doc/107354700 
